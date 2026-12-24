@@ -21,7 +21,7 @@ st.title("🚨 Accident Detection from CCTV Frames")
 st.caption("VGG16 transfer learning model trained on the Accident Detection from CCTV Footage dataset.")
 
 st.warning(
-    "Demo only. On the 100-image test set this model reached 61% accuracy, "
+    "Demo only. On the 100-image test set this model reached 70% accuracy, "
     "so its predictions are not reliable enough for real monitoring."
 )
 
@@ -38,16 +38,16 @@ with st.sidebar:
     st.header("About the model")
     st.markdown(
         "**Test set results** (100 images)\n\n"
-        "- Accuracy: **61.00%**\n"
-        "- Accident: precision **0.55**, recall **0.91**\n"
-        "- Non Accident: precision **0.82**, recall **0.34**\n\n"
+        "- Accuracy: **70.00%**\n"
+        "- Accident: precision **0.70**, recall **0.64**\n"
+        "- Non Accident: precision **0.70**, recall **0.75**\n\n"
         "**Input handling**\n\n"
         "- Resized to 224 x 224, RGB\n"
         "- Pixel values divided by 255\n"
     )
     st.info(
-        "The model catches most real accidents (recall 0.91) but also flags many "
-        "normal frames as accidents (Non Accident recall 0.34)."
+        "The model achieves balanced performance across both classes "
+        "(Accident recall 0.64, Non Accident recall 0.75) at 70% overall accuracy.”
     )
 
 uploaded = st.file_uploader("Upload a CCTV frame (JPG or PNG)", type=["jpg", "jpeg", "png"])
