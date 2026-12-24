@@ -10,6 +10,6 @@ This is a demo. The model scored 61% accuracy on the 100-image test set.
 | File | Purpose |
 |---|---|
 | `app.py` | The Streamlit app |
-| `inference.py` | Image preprocessing and prediction (same steps as the training generators) |
+| `inference.py` | Image preprocessing and prediction |
 | `requirements.txt` | Packages installed on Streamlit Community Cloud |
-| `accident_model.keras` | Trained model, about 60 MB (you create this, see below) |# CNN_Accident_Detection
+| `accident_model.keras` | Trained model, about 60 MB |
