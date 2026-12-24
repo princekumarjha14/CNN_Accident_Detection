@@ -46,8 +46,8 @@ with st.sidebar:
         "- Pixel values divided by 255\n"
     )
     st.info(
-        "The model achieves balanced performance across both classes "
-        "(Accident recall 0.64, Non Accident recall 0.75) at 70% overall accuracy.”
+        """The model achieves balanced performance across both classes
+        (Accident recall 0.64, Non Accident recall 0.75) at 70% overall accuracy."""
     )
 
 uploaded = st.file_uploader("Upload a CCTV frame (JPG or PNG)", type=["jpg", "jpeg", "png"])
