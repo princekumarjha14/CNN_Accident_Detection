@@ -1,15 +1,5 @@
 # Accident Detection from CCTV Frames
 
-Streamlit app for the VGG16 transfer learning model trained on the Accident Detection from CCTV Footage dataset.
-Upload a frame and the app predicts Accident or Non Accident.
+Streamlit app for a VGG16 transfer-learning classifier. Upload up to 12 frames, get Accident / No accident / Uncertain with probabilities, download results as CSV.
 
-This is a demo. The model scored 61% accuracy on the 100-image test set.
-
-## Files
-
-| File | Purpose |
-|---|---|
-| `app.py` | The Streamlit app |
-| `inference.py` | Image preprocessing and prediction |
-| `requirements.txt` | Packages installed on Streamlit Community Cloud |
-| `accident_model.keras` | Trained model, about 60 MB |
+File needed next to `app.py`: `accident_model.keras`. Demo only (70% test accuracy).
